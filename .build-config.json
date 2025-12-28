@@ -1,0 +1,19 @@
+{
+  "projectId": "6951c225054a495964fe3233",
+  "userId": "unknown",
+  "workspaceId": "default",
+  "accountId": "default",
+  "buildConfig": {
+    "nodeVersion": "20",
+    "buildCommand": "npm run build",
+    "outputDirectory": "out",
+    "buildTimeout": 180000
+  },
+  "deployment": {
+    "provider": "cloudflare-r2",
+    "bucket": "preview-sites",
+    "basePath": "sites/6951c225054a495964fe3233",
+    "makePublic": true,
+    "workerUrl": "https://webline-cdn.icy-king-3e6b.workers.dev"
+  }
+}
